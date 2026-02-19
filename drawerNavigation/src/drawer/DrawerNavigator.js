@@ -14,7 +14,7 @@ const DrawerNavigator = () => {
     return (
         <NavigationContainer>
             <Drawer.Navigator 
-            screenOptions={{
+            screenOptions={{                        //not necessary if you do not want customization
                 drawerActiveBackgroundColor: 'pink',    //it chnages the background color of selected option (byu default its lightBlue)
                 drawerStyle: {
                     backgroundColor:'orange'   //changes the whole drawers bg color
